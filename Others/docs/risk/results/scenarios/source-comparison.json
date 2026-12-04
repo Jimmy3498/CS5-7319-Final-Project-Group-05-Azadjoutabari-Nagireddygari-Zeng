@@ -1,0 +1,52 @@
+[
+  {
+    "path": "layered/application.py",
+    "normalized_equal_to_original_experiment_commit": true,
+    "sha256": "022d03adf4e0d5341e1360aa1f9376a83a259b1714123cba59409ace08e7270f"
+  },
+  {
+    "path": "layered/gateway.py",
+    "normalized_equal_to_original_experiment_commit": true,
+    "sha256": "0d71744ccd303b3d436a62177a955c37d8ce3f5be2f8b8d4a475884d2ded7357"
+  },
+  {
+    "path": "event_based/handlers.py",
+    "normalized_equal_to_original_experiment_commit": true,
+    "sha256": "7776ed7cb55b0b5000b841bf16efb2615e2c27902bdda8f88096b71e837d2db6"
+  },
+  {
+    "path": "event_based/bus.py",
+    "normalized_equal_to_original_experiment_commit": true,
+    "sha256": "2ad515b815a709e1cb5f941e6056091ce92f506ad78c0acce1e9fc58467b8f4c"
+  },
+  {
+    "path": "event_based/gateway.py",
+    "normalized_equal_to_original_experiment_commit": true,
+    "sha256": "54125c77257607ff446b5d94403a5ad1883e992ee977a6581e29cb9358534b8d"
+  },
+  {
+    "path": "event_based/recovery.py",
+    "normalized_equal_to_original_experiment_commit": true,
+    "sha256": "cddc23da2abbb14dc472605a1400b66ee9cdb2ff7fc1586aae2a07da48436d9a"
+  },
+  {
+    "path": "shared/domain/gameplay.py",
+    "normalized_equal_to_original_experiment_commit": true,
+    "sha256": "a80c2397b4bcba89694378cf51b590fc3d2d315f209ebebf97002078ab68698d"
+  },
+  {
+    "path": "shared/domain/knowledge.py",
+    "normalized_equal_to_original_experiment_commit": true,
+    "sha256": "176652035d2758aee9284f479adc732320957bb180dd6c09157a0bbec420fcb0"
+  },
+  {
+    "path": "shared/infrastructure/sqlite.py",
+    "normalized_equal_to_original_experiment_commit": true,
+    "sha256": "1b3fc48f84084f5c5e5ad71a7152e70d34ddcf137dc8ee85ff57034ef46e480e"
+  },
+  {
+    "path": "shared/infrastructure/provider.py",
+    "normalized_equal_to_original_experiment_commit": true,
+    "sha256": "27ba58db6d22850232214faaa787b2e882624d30819a1a8c5a2f26b22c01910c"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "started_utc": "2026-12-04T05:00:08.430203+00:00",
+  "source_commit": "d0892bc7d49a751af1cd1e0d297cb1723aee7993",
+  "python": "3.14.3",
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "harness_sha256": "e73a017d93a5fcb1cc41854330ae8017c0cdebfa963596a417cf90602958a32e",
+  "mode": "controlled",
+  "model": null,
+  "actions": [
+    "Walk from the Great Hall into the Antechamber."
+  ],
+  "repetitions": 3,
+  "controlled_delay_per_call": 6,
+  "targets": {
+    "each_turn_completed_within_seconds": 15,
+    "event_submit_within_seconds": 0.25,
+    "accepted_turns_and_revision": 1,
+    "duplicate_provider_calls": 0
+  },
+  "provider_settings": "Application defaults; no temperature, seed or token limit override",
+  "poll_interval_seconds": 0.005
+}

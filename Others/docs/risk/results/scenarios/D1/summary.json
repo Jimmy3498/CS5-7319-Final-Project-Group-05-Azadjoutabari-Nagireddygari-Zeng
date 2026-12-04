@@ -1,0 +1,26 @@
+{
+  "finished_utc": "2026-12-04T05:04:50.977551+00:00",
+  "stopped_on_provider_errors": false,
+  "results": {
+    "layered": {
+      "trials": 15,
+      "completed": 13,
+      "completed_within_15s": 13,
+      "completion_seconds": {
+        "minimum": 3.634453749284148,
+        "median": 5.180053500458598,
+        "maximum": 8.221698082983494
+      }
+    },
+    "event_based": {
+      "trials": 15,
+      "completed": 13,
+      "completed_within_15s": 13,
+      "completion_seconds": {
+        "minimum": 4.1743052918463945,
+        "median": 5.476075708866119,
+        "maximum": 12.888013791292906
+      }
+    }
+  }
+}

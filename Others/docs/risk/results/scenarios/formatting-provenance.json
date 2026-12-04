@@ -1,0 +1,6 @@
+{
+  "measured_source_sha256": "e73a017d93a5fcb1cc41854330ae8017c0cdebfa963596a417cf90602958a32e",
+  "submitted_source_sha256": "123e34a86b42608f14931d638261ee7436b6e49f4dc725332996cb172259ddad",
+  "python_ast_equal": true,
+  "change": "Ruff formatting only; measured source retained in measured-source/scenario_probe.py.txt"
+}

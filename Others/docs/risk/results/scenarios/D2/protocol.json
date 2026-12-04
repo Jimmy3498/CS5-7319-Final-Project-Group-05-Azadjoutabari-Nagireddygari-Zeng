@@ -1,0 +1,26 @@
+{
+  "started_utc": "2026-12-04T05:05:33.691757+00:00",
+  "source_commit": "d0892bc7d49a751af1cd1e0d297cb1723aee7993",
+  "python": "3.14.3",
+  "platform": "macOS-26.5.1-arm64-arm-64bit-Mach-O",
+  "harness_sha256": "80e36ac42935f3d8e5a99871d4e2b5977686cd9edf63f76ec505bc24cb358192",
+  "mode": "live",
+  "model": "deepseek-flash",
+  "actions": [
+    "Walk from the Great Hall into the Antechamber.",
+    "Walk from the Great Hall into the Service Passage.",
+    "Stay in the Great Hall and observe the room without changing anything.",
+    "Stay in the Great Hall and greet Mara without changing anything.",
+    "Pick up the visible wedding chalice in the Great Hall."
+  ],
+  "repetitions": 1,
+  "controlled_delay_per_call": 6,
+  "targets": {
+    "each_turn_completed_within_seconds": 15,
+    "event_submit_within_seconds": 0.25,
+    "accepted_turns_and_revision": 1,
+    "duplicate_provider_calls": 0
+  },
+  "provider_settings": "Application defaults; no temperature, seed or token limit override",
+  "poll_interval_seconds": 0.005
+}

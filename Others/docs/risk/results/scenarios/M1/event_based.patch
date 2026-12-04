@@ -1,0 +1,26 @@
+--- a/Unselected/event_based/gateway.py
++++ b/Unselected/event_based/gateway.py
+@@ -1,5 +1,7 @@
+ from dataclasses import replace
+ from uuid import uuid4
++
++from shared.audit_probe import consume
+ 
+ from shared.commands import Command
+ from shared.domain.services import Services
+@@ -24,6 +26,7 @@
+         self.subscriber_failures: list[tuple[str, str]] = []
+         self.bus = InProcessBus(self._failed)
+         self.handlers = ComponentHandlers(services, self.bus, self.statuses)
++        self.bus.subscribe(Topic.TURN_COMMITTED, "scenario-audit", lambda m: consume(m.notice))
+         self.handlers.register()
+         self.recovery = CompletionRecovery(services, self.bus)
+         self.recovery.recover()
+--- a/Unselected/shared/audit_probe.py
++++ b/Unselected/shared/audit_probe.py
+@@ -0,0 +1,5 @@
++observed = []
++
++
++def consume(notice):
++    observed.append((notice.event_id, notice.session_id, notice.revision))

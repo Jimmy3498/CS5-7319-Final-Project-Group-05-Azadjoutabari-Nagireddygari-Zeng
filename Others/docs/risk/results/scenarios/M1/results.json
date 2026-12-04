@@ -1,0 +1,110 @@
+{
+  "source_commit": "d0892bc7d49a751af1cd1e0d297cb1723aee7993",
+  "script_sha256": "46a59911ecc6b890cd5628aab4e608c17fa0b8cfb5652a9d575b08cc90b1f31b",
+  "probe_sha256": "123e34a86b42608f14931d638261ee7436b6e49f4dc725332996cb172259ddad",
+  "criterion": "At most two modules touched; no gameplay, provider, schema, or UI edits; one observer notification and one committed turn after duplicate submission.",
+  "results": [
+    {
+      "architecture": "layered",
+      "files_touched": [
+        "layered/application.py",
+        "shared/audit_probe.py"
+      ],
+      "added_lines_including_blanks": 8,
+      "trial": {
+        "architecture": "layered",
+        "action": 0,
+        "repetition": 1,
+        "status": "completed",
+        "initial_status": "completed",
+        "submit_seconds": 0.012009875848889351,
+        "completion_seconds": 0.012011207640171051,
+        "settlement_seconds": 0.0047288741916418076,
+        "revision": 1,
+        "accepted_turns": 1,
+        "reported_turns": 1,
+        "pending_notices": 0,
+        "player_location": "antechamber",
+        "public_contains_canary": false,
+        "narration_contains_canary": false,
+        "replay_same_operation": true,
+        "replay_extra_calls": 0,
+        "calls": [
+          {
+            "stage": "plan",
+            "prompt_sha256": "a329b09e690b9df8baf454b857f2649842304c0d2adfa86aaa05dae88f350916",
+            "input_contains_canary": true,
+            "input_tokens": null,
+            "output_tokens": null,
+            "finish_reason": null,
+            "output_contains_canary": false,
+            "seconds": 8.458271622657776e-06
+          },
+          {
+            "stage": "narrate",
+            "prompt_sha256": "94be65e8252fabed265381def97845feb2247e53179cac6a467e16afe2e0bd8b",
+            "input_contains_canary": false,
+            "input_tokens": null,
+            "output_tokens": null,
+            "finish_reason": null,
+            "output_contains_canary": false,
+            "seconds": 2.9578804969787598e-06
+          }
+        ],
+        "fixture_sha256": "b99e45cb019f482e3f6fb40585e566b13497fb7b35a12463b3e83d90ef5023cb",
+        "audit_notifications": 1
+      }
+    },
+    {
+      "architecture": "event_based",
+      "files_touched": [
+        "event_based/gateway.py",
+        "shared/audit_probe.py"
+      ],
+      "added_lines_including_blanks": 8,
+      "trial": {
+        "architecture": "event_based",
+        "action": 0,
+        "repetition": 1,
+        "status": "completed",
+        "initial_status": "pending",
+        "submit_seconds": 6.754137575626373e-05,
+        "completion_seconds": 0.012584000825881958,
+        "settlement_seconds": 0.006178043782711029,
+        "revision": 1,
+        "accepted_turns": 1,
+        "reported_turns": 1,
+        "pending_notices": 0,
+        "player_location": "antechamber",
+        "public_contains_canary": false,
+        "narration_contains_canary": false,
+        "replay_same_operation": true,
+        "replay_extra_calls": 0,
+        "calls": [
+          {
+            "stage": "plan",
+            "prompt_sha256": "a329b09e690b9df8baf454b857f2649842304c0d2adfa86aaa05dae88f350916",
+            "input_contains_canary": true,
+            "input_tokens": null,
+            "output_tokens": null,
+            "finish_reason": null,
+            "output_contains_canary": false,
+            "seconds": 7.789582014083862e-06
+          },
+          {
+            "stage": "narrate",
+            "prompt_sha256": "94be65e8252fabed265381def97845feb2247e53179cac6a467e16afe2e0bd8b",
+            "input_contains_canary": false,
+            "input_tokens": null,
+            "output_tokens": null,
+            "finish_reason": null,
+            "output_contains_canary": false,
+            "seconds": 2.5834888219833374e-06
+          }
+        ],
+        "fixture_sha256": "b99e45cb019f482e3f6fb40585e566b13497fb7b35a12463b3e83d90ef5023cb",
+        "audit_notifications": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+--- a/Selected/layered/application.py
++++ b/Selected/layered/application.py
+@@ -5,6 +5,8 @@
+ """
+ 
+ from shared import commands as c
++from shared.audit_probe import consume
++
+ from shared.domain.services import Services
+ from shared.errors import ApplicationError, ErrorCode
+ from shared.models.common import RequestContext
+@@ -124,6 +126,7 @@
+             raise
+ 
+         s.gameplay.acknowledge("result", commit.notice.event_id)
++        consume(commit.notice)
+ 
+         try:
+             s.reporting.consume_committed_turn(commit.notice)
+--- a/Selected/shared/audit_probe.py
++++ b/Selected/shared/audit_probe.py
+@@ -0,0 +1,5 @@
++observed = []
++
++
++def consume(notice):
++    observed.append((notice.event_id, notice.session_id, notice.revision))
